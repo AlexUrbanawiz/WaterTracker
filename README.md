@@ -1,50 +1,48 @@
-# Welcome to your Expo app 👋
+# Water Tracker
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A simple mobile app built with React Native and Expo that helps you track your daily water intake. Tap to log each glass of water you drink and watch an animated water bottle fill up as you work toward your daily goal of 8 glasses. Progress is saved locally so it persists even if you close the app, and resets automatically at midnight each day.
 
-## Get started
+## Instructions for Build and Use
 
-1. Install dependencies
+Steps to build and/or run the software:
 
-   ```bash
-   npm install
-   ```
+1. Clone or download the repository and navigate to the project folder
+2. Run `npm install` to install all dependencies
+3. Run `npx expo install @react-native-async-storage/async-storage` to install local storage support
+4. Run `npx expo start` to start the development server
+5. Press `i` for iOS simulator, `a` for Android emulator, or scan the QR code with the Expo Go app on your physical device
 
-2. Start the app
+Instructions for using the software:
 
-   ```bash
-   npx expo start
-   ```
+1. Open the app — your progress from today will automatically load if you've used it before
+2. Tap **+ Add Glass** each time you drink a glass of water; the bottle will fill and the percentage will update
+3. Tap **− Undo** if you accidentally logged a glass you didn't drink
+4. Tap **Reset** to clear your progress for the day
+5. Once you reach 8 glasses, the app will display a goal-reached message — come back tomorrow and it resets automatically
 
-In the output, you'll find options to open the app in a
+## Development Environment
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+To recreate the development environment, you need the following software and/or libraries with the specified versions:
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+* Node.js v18+
+* Expo SDK 51+
+* React Native 0.74+
+* @react-native-async-storage/async-storage 1.23+
+* Expo Go app (for physical device testing)
 
-## Get a fresh project
+## Useful Websites to Learn More
 
-When you're ready, run:
+I found these websites useful in developing this software:
 
-```bash
-npm run reset-project
-```
+* [Expo Documentation](https://docs.expo.dev)
+* [React Native Documentation](https://reactnative.dev/docs/getting-started)
+* [AsyncStorage Docs](https://react-native-async-storage.github.io/async-storage/docs/usage)
+* [React Native Animated API](https://reactnative.dev/docs/animated)
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Future Work
 
-## Learn more
+The following items I plan to fix, improve, and/or add to this project in the future:
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+* [ ] Add a settings screen to allow the user to customize their daily glass goal
+* [ ] Add a history screen showing a weekly or monthly log of daily intake
+* [ ] Add a push notification reminder to drink water at set intervals throughout the day
