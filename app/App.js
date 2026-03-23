@@ -89,7 +89,7 @@ function GlassRow({ count, goal }) {
           key={i}
           style={[styles.glassIcon, i < count && styles.glassIconFilled]}
         >
-          🥛
+          💧
         </Text>
       ))}
     </View>
